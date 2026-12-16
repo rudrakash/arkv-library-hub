@@ -1,70 +1,58 @@
-# Welcome to your Lovable project
+# Library Reservation System
 
-## Project info
+A web app for reserving library books and tables, with admin approval of requests. Built with Lovable.
 
-**URL**: https://lovable.dev/projects/d7714c15-56e3-4f30-9f6c-22661c0bd7f1
+## Features
 
-## How can I edit this code?
+- Sign-up and login
+- Book and table reservations
+- Collection of student details with reservation requests
+- Admin page to approve or reject requests
+- Live updates to the pending requests list
 
-There are several ways of editing your application.
+## How It Works
 
-**Use Lovable**
+1. A user signs in and requests a book or a table.
+2. The request is saved as pending.
+3. An admin approves or rejects it.
+4. On approval, the book or table is marked as taken.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/d7714c15-56e3-4f30-9f6c-22661c0bd7f1) and start prompting.
+## Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+| Layer | Tools |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| Styling | Tailwind CSS, shadcn/ui |
+| Backend | Supabase (authentication, PostgreSQL, row-level security) |
 
-**Use your preferred IDE**
+## Getting Started
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Prerequisites
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Node.js and a Supabase project with the SQL files in `supabase/migrations` applied in order.
 
-Follow these steps:
+### Setup
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Create a `.env` file in the project folder:
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+```
+VITE_SUPABASE_PROJECT_ID=your_project_id
+VITE_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
+VITE_SUPABASE_URL=your_project_url
+```
 
-# Step 3: Install the necessary dependencies.
-npm i
+Then run:
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Open the link Vite prints.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Author
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/d7714c15-56e3-4f30-9f6c-22661c0bd7f1) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
+Rudrakash Agarwal – [GitHub](https://github.com/rudrakash)
 
 Yes, you can!
 
